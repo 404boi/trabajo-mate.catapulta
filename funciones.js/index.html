@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CataJS: Simulador de Catapulta</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Simulador de Trayectoria Parabólica</h1>
+
+        <canvas id="simulacionCanvas" width="800" height="400"></canvas>
+
+        <div class="controls">
+            
+            <div class="input-group">
+                <label for="angulo">Ángulo (<span id="valorAngulo">45</span>°):</label>
+                <input type="range" id="angulo" min="0" max="90" value="45">
+            </div>
+
+            <div class="input-group">
+                <label for="velocidad">Fuerza (<span id="valorVelocidad">50</span> m/s):</label>
+                <input type="range" id="velocidad" min="10" max="100" value="50">
+            </div>
+
+            <div class="buttons">
+                <button id="btnLanzar" class="btn-primary">¡Lanzar!</button>
+                <button id="btnLimpiar" class="btn-secondary">Limpiar</button>
+            </div>
+
+            <div class="resultados-box">
+                <h3>Resultados del Lanzamiento</h3>
+                <p>Distancia Total: <span id="resDistancia">0.00</span> m</p>
+                <p>Altura Máxima: <span id="resAltura">0.00</span> m</p>
+                <p>Tiempo de Vuelo: <span id="resTiempo">0.00</span> s</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="proyectil.js"></script>
+</body>
+</html>
